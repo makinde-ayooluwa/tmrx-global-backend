@@ -2,8 +2,8 @@ const { RestClientV5 } = require("bybit-api");
 
 const client = new RestClientV5({
     testnet: false,
-    secret: process.env.BYBIT_SECRET_KEY,
-    key: process.env.BYBIT_API_KEY
+    // secret: process.env.BYBIT_SECRET_KEY,
+    // key: process.env.BYBIT_API_KEY
 });
 
 const getTickers = async (category = "spot") => {
